@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(python scripts/data_download:*)",
+      "Bash(where python)",
+      "Bash(py --version)",
+      "Bash(curl:*)",
+      "Bash(unzip:*)",
+      "Bash(mv:*)",
+      "Bash(true)",
+      "Bash(pip install:*)",
+      "Bash(conda:*)",
+      "Bash(venvScripts:*)",
+      "Bash(.venvScriptsactivate)",
+      "Bash(call venvScriptsactivate.bat)",
+      "Bash(python.exe -m pip install:*)",
+      "Bash(fresh_venvScriptspython.exe -m uvicorn backend.app.main:app --reload --host 127.0.0.1 --port 8000)",
+      "Bash(python.exe -m uvicorn:*)",
+      "Bash(\"..\\fresh_venv\\Scripts\\python.exe\" -m uvicorn app.main:app --reload --host 127.0.0.1 --port 8000)",
+      "Bash(python:*)",
+      "Bash(taskkill:*)",
+      "Bash(npm start)",
+      "Bash(set PORT=3001)",
+      "Bash(start http://localhost:3000)",
+      "Bash(npm start:*)",
+      "Bash(start http://localhost:3001)",
+      "Bash(rm:*)",
+      "Bash(del \"Enhanced_Real_Dataset_Training.py\" \"Fixed_Colab_Training.py\" \"train_enhanced_1000_samples.py\" \"train_with_real_data.py\")"
+    ],
+    "deny": []
+  }
+}

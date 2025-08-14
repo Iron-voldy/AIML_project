@@ -1,0 +1,61 @@
+{
+  "training_completed": "2025-08-12T15:27:30.757888",
+  "professional_datasets_utilized": {
+    "ddi_corpus": {
+      "url": "https://github.com/isegura/DDICorpus",
+      "description": "Drug-drug interaction corpus",
+      "samples_generated": 82
+    },
+    "synthea": {
+      "url": "https://github.com/synthetichealth/synthea",
+      "description": "Synthetic health records",
+      "samples_generated": 1000
+    },
+    "drug_classification": {
+      "url": "https://www.kaggle.com/datasets/prathamtripathi/drug-classification",
+      "description": "Drug classification dataset",
+      "integration": "Used for drug class-based risk assessment"
+    },
+    "protein_interactions": {
+      "urls": [
+        "https://huggingface.co/datasets/keanec27/Drug_Protein_Interactions_space",
+        "https://huggingface.co/datasets/keanec27/Drug_Protein_Interactions",
+        "https://huggingface.co/datasets/keanec27/Drug_Protein_Interactions_Smiles"
+      ],
+      "description": "Drug-protein interaction datasets",
+      "integration": "Enhanced mechanism-based interaction detection"
+    }
+  },
+  "comprehensive_statistics": {
+    "total_samples": 1582,
+    "target_achievement": "1582/2000",
+    "risk_levels": {
+      "LOW": 1000,
+      "HIGH": 268,
+      "CRITICAL": 230,
+      "MEDIUM": 84
+    },
+    "data_sources": {
+      "safe_synthea_ehr": 1000,
+      "elderly_beers_criteria": 200,
+      "pediatric_safety_cases": 150,
+      "critical_medication_errors": 150,
+      "real_ddi_interactions": 82
+    },
+    "age_distribution": {
+      "pediatric": 150,
+      "adult": 942,
+      "elderly": 490
+    }
+  },
+  "model_performance": {
+    "train_accuracy": 1.0,
+    "test_accuracy": 0.9936908517350158,
+    "oob_score": 0.9889328063241106,
+    "classification_report": "              precision    recall  f1-score   support\n\n    CRITICAL       1.00      0.98      0.99        46\n        HIGH       0.96      1.00      0.98        54\n         LOW       1.00      1.00      1.00       200\n      MEDIUM       1.00      0.94      0.97        17\n\n    accuracy                           0.99       317\n   macro avg       0.99      0.98      0.99       317\nweighted avg       0.99      0.99      0.99       317\n",
+    "dataset_size": 1582,
+    "feature_count": 2942
+  },
+  "model_path": "models/comprehensive_professional_model.pkl",
+  "training_data_path": "data/processed/comprehensive_real_dataset.csv"
+}

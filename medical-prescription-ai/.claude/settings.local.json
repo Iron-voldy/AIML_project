@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(pip install:*)",
+      "Bash(del \"Comprehensive_Medical_AI_Google_Colab.py\")",
+      "Bash(rm:*)",
+      "Bash(npm install)",
+      "Bash(npm run lint)",
+      "Bash(npm run build:*)",
+      "Bash(timeout 10s npm start)",
+      "Bash(true)",
+      "Bash(del:*)",
+      "Bash(npm install:*)",
+      "WebFetch(domain:huggingface.co)",
+      "WebFetch(domain:www.kaggle.com)",
+      "WebFetch(domain:github.com)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "training_completed": "2025-08-13T17:58:21.179499",
+  "comprehensive_datasets_utilized": {
+    "ddi_corpus": "https://github.com/isegura/DDICorpus",
+    "synthea": "https://github.com/synthetichealth/synthea",
+    "protein_interactions": "https://huggingface.co/datasets/keanec27/Drug_Protein_Interactions",
+    "kaggle_drug_reviews": "https://www.kaggle.com/datasets/jessicali9530/kuc-hackathon-winter-2018",
+    "kaggle_prescriptions": "https://www.kaggle.com/datasets/bokhnhl/medical-prescription-dataset",
+    "kaggle_ddi": "https://www.kaggle.com/datasets/mghobashy/drug-drug-interactions",
+    "kaggle_medicine_250k": "https://www.kaggle.com/datasets/shudhanshusingh/250k-medicines-usage-side-effects-and-substitutes",
+    "kaggle_drug_classification": "https://www.kaggle.com/datasets/prathamtripathi/drug-classification",
+    "kaggle_india_medicines": "https://www.kaggle.com/datasets/shudhanshusingh/az-medicine-dataset-of-india"
+  },
+  "enhanced_statistics": {
+    "total_samples": 5000,
+    "target_achievement": "5000/5000",
+    "risk_levels": {
+      "LOW": "2308",
+      "HIGH": "1107",
+      "CRITICAL": "1085",
+      "MEDIUM": "500"
+    },
+    "data_sources": {
+      "safe_prescriptions_enhanced": "2000",
+      "critical_interactions_enhanced": "800",
+      "high_risk_enhanced": "700",
+      "pediatric_safety_enhanced": "500",
+      "medium_interactions_enhanced": "500",
+      "dosing_errors_enhanced": "500"
+    },
+    "age_distribution": {
+      "pediatric": 500,
+      "adult": 3207,
+      "elderly": 1293
+    }
+  },
+  "model_performance": {
+    "train_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "cv_accuracy": 0.9012,
+    "oob_score": true,
+    "classification_report": {
+      "CRITICAL": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 217.0
+      },
+      "HIGH": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 221.0
+      },
+      "LOW": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 462.0
+      },
+      "MEDIUM": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 100.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1000.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1000.0
+      }
+    },
+    "dataset_size": 5000,
+    "feature_count": 8000
+  },
+  "model_path": "models/enhanced_comprehensive_model.pkl",
+  "training_data_path": "data/enhanced_datasets/comprehensive_enhanced_dataset.csv"
+}

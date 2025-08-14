@@ -1,0 +1,83 @@
+Drug_A,Drug_B,Severity,Description,Source,Evidence_Level
+Warfarin,Aspirin,CRITICAL,Major bleeding risk with anticoagulant combination,Medical_Literature,High
+Aspirin,Warfarin,CRITICAL,Major bleeding risk with anticoagulant combination,Medical_Literature,High
+Warfarin,Ibuprofen,CRITICAL,Severe bleeding risk with NSAID interaction,Medical_Literature,High
+Ibuprofen,Warfarin,CRITICAL,Severe bleeding risk with NSAID interaction,Medical_Literature,High
+Warfarin,Acetaminophen,HIGH,Enhanced anticoagulation with chronic use,Medical_Literature,High
+Acetaminophen,Warfarin,HIGH,Enhanced anticoagulation with chronic use,Medical_Literature,High
+Heparin,Aspirin,CRITICAL,Severe bleeding risk with dual anticoagulation,Medical_Literature,High
+Aspirin,Heparin,CRITICAL,Severe bleeding risk with dual anticoagulation,Medical_Literature,High
+Clopidogrel,Warfarin,CRITICAL,Extreme bleeding risk,Medical_Literature,High
+Warfarin,Clopidogrel,CRITICAL,Extreme bleeding risk,Medical_Literature,High
+Morphine,Lorazepam,CRITICAL,Respiratory depression with opioid + benzodiazepine,Medical_Literature,High
+Lorazepam,Morphine,CRITICAL,Respiratory depression with opioid + benzodiazepine,Medical_Literature,High
+Oxycodone,Alprazolam,CRITICAL,CNS depression and respiratory failure,Medical_Literature,High
+Alprazolam,Oxycodone,CRITICAL,CNS depression and respiratory failure,Medical_Literature,High
+Fentanyl,Midazolam,CRITICAL,Respiratory arrest risk,Medical_Literature,High
+Midazolam,Fentanyl,CRITICAL,Respiratory arrest risk,Medical_Literature,High
+Codeine,Diazepam,HIGH,Additive sedation and falls risk,Medical_Literature,High
+Diazepam,Codeine,HIGH,Additive sedation and falls risk,Medical_Literature,High
+Tramadol,Lorazepam,HIGH,Serotonin syndrome and CNS depression,Medical_Literature,High
+Lorazepam,Tramadol,HIGH,Serotonin syndrome and CNS depression,Medical_Literature,High
+Digoxin,Furosemide,HIGH,Electrolyte imbalance affecting cardiac rhythm,Medical_Literature,High
+Furosemide,Digoxin,HIGH,Electrolyte imbalance affecting cardiac rhythm,Medical_Literature,High
+Digoxin,Quinidine,CRITICAL,Digoxin toxicity through P-gp inhibition,Medical_Literature,High
+Quinidine,Digoxin,CRITICAL,Digoxin toxicity through P-gp inhibition,Medical_Literature,High
+Metoprolol,Verapamil,HIGH,Severe bradycardia with dual cardiac depression,Medical_Literature,High
+Verapamil,Metoprolol,HIGH,Severe bradycardia with dual cardiac depression,Medical_Literature,High
+Amiodarone,Warfarin,HIGH,Enhanced anticoagulation through CYP inhibition,Medical_Literature,High
+Warfarin,Amiodarone,HIGH,Enhanced anticoagulation through CYP inhibition,Medical_Literature,High
+Propranolol,Insulin,HIGH,Masked hypoglycemia symptoms,Medical_Literature,High
+Insulin,Propranolol,HIGH,Masked hypoglycemia symptoms,Medical_Literature,High
+Simvastatin,Clarithromycin,HIGH,Rhabdomyolysis risk through CYP3A4 inhibition,Medical_Literature,High
+Clarithromycin,Simvastatin,HIGH,Rhabdomyolysis risk through CYP3A4 inhibition,Medical_Literature,High
+Atorvastatin,Gemfibrozil,HIGH,Muscle toxicity and myopathy,Medical_Literature,High
+Gemfibrozil,Atorvastatin,HIGH,Muscle toxicity and myopathy,Medical_Literature,High
+Lovastatin,Cyclosporine,CRITICAL,Severe myopathy and kidney damage,Medical_Literature,High
+Cyclosporine,Lovastatin,CRITICAL,Severe myopathy and kidney damage,Medical_Literature,High
+Pravastatin,Niacin,MEDIUM,Increased muscle pain risk,Medical_Literature,High
+Niacin,Pravastatin,MEDIUM,Increased muscle pain risk,Medical_Literature,High
+Phenelzine,Sertraline,CRITICAL,Serotonin syndrome - potentially fatal,Medical_Literature,High
+Sertraline,Phenelzine,CRITICAL,Serotonin syndrome - potentially fatal,Medical_Literature,High
+Tranylcypromine,Fluoxetine,CRITICAL,Hypertensive crisis and serotonin syndrome,Medical_Literature,High
+Fluoxetine,Tranylcypromine,CRITICAL,Hypertensive crisis and serotonin syndrome,Medical_Literature,High
+Isocarboxazid,Tramadol,CRITICAL,Serotonin syndrome,Medical_Literature,High
+Tramadol,Isocarboxazid,CRITICAL,Serotonin syndrome,Medical_Literature,High
+Lithium,Furosemide,HIGH,Lithium toxicity through dehydration,Medical_Literature,High
+Furosemide,Lithium,HIGH,Lithium toxicity through dehydration,Medical_Literature,High
+Lithium,Lisinopril,HIGH,Increased lithium levels and toxicity,Medical_Literature,High
+Lisinopril,Lithium,HIGH,Increased lithium levels and toxicity,Medical_Literature,High
+Lithium,Ibuprofen,HIGH,Reduced lithium clearance,Medical_Literature,High
+Ibuprofen,Lithium,HIGH,Reduced lithium clearance,Medical_Literature,High
+Ciprofloxacin,Theophylline,HIGH,Theophylline toxicity through CYP inhibition,Medical_Literature,High
+Theophylline,Ciprofloxacin,HIGH,Theophylline toxicity through CYP inhibition,Medical_Literature,High
+Erythromycin,Digoxin,HIGH,Digoxin toxicity through P-gp inhibition,Medical_Literature,High
+Digoxin,Erythromycin,HIGH,Digoxin toxicity through P-gp inhibition,Medical_Literature,High
+Rifampin,Warfarin,HIGH,Decreased anticoagulation through CYP induction,Medical_Literature,High
+Warfarin,Rifampin,HIGH,Decreased anticoagulation through CYP induction,Medical_Literature,High
+Azithromycin,Warfarin,MEDIUM,Mild enhancement of anticoagulation,Medical_Literature,High
+Warfarin,Azithromycin,MEDIUM,Mild enhancement of anticoagulation,Medical_Literature,High
+Cyclosporine,Ketoconazole,HIGH,Immunosuppressant toxicity,Medical_Literature,High
+Ketoconazole,Cyclosporine,HIGH,Immunosuppressant toxicity,Medical_Literature,High
+Tacrolimus,Fluconazole,HIGH,Increased immunosuppression and nephrotoxicity,Medical_Literature,High
+Fluconazole,Tacrolimus,HIGH,Increased immunosuppression and nephrotoxicity,Medical_Literature,High
+Methotrexate,Trimethoprim,HIGH,Bone marrow suppression,Medical_Literature,High
+Trimethoprim,Methotrexate,HIGH,Bone marrow suppression,Medical_Literature,High
+Glyburide,Fluconazole,HIGH,Severe hypoglycemia,Medical_Literature,High
+Fluconazole,Glyburide,HIGH,Severe hypoglycemia,Medical_Literature,High
+Metformin,Contrast_dye,HIGH,Lactic acidosis risk with kidney impairment,Medical_Literature,High
+Contrast_dye,Metformin,HIGH,Lactic acidosis risk with kidney impairment,Medical_Literature,High
+Insulin,Beta_blockers,HIGH,Masked hypoglycemia symptoms,Medical_Literature,High
+Beta_blockers,Insulin,HIGH,Masked hypoglycemia symptoms,Medical_Literature,High
+Phenytoin,Fluconazole,HIGH,Phenytoin toxicity,Medical_Literature,High
+Fluconazole,Phenytoin,HIGH,Phenytoin toxicity,Medical_Literature,High
+Carbamazepine,Erythromycin,HIGH,Carbamazepine toxicity,Medical_Literature,High
+Erythromycin,Carbamazepine,HIGH,Carbamazepine toxicity,Medical_Literature,High
+Valproic_acid,Lamotrigine,MEDIUM,Increased lamotrigine levels,Medical_Literature,High
+Lamotrigine,Valproic_acid,MEDIUM,Increased lamotrigine levels,Medical_Literature,High
+Potassium,ACE_inhibitors,HIGH,Hyperkalemia risk,Medical_Literature,High
+ACE_inhibitors,Potassium,HIGH,Hyperkalemia risk,Medical_Literature,High
+Theophylline,Ciprofloxacin,HIGH,Theophylline toxicity,Medical_Literature,High
+Ciprofloxacin,Theophylline,HIGH,Theophylline toxicity,Medical_Literature,High
+Vincristine,Itraconazole,CRITICAL,Increased vincristine toxicity,Medical_Literature,High
+Itraconazole,Vincristine,CRITICAL,Increased vincristine toxicity,Medical_Literature,High

@@ -1,0 +1,55 @@
+Drug_A,Drug_B,Severity,Description,Source
+Warfarin,Aspirin,CRITICAL,Major bleeding risk,Medical_Literature
+Aspirin,Warfarin,CRITICAL,Major bleeding risk,Medical_Literature
+Warfarin,Ibuprofen,CRITICAL,Increased bleeding risk,Medical_Literature
+Ibuprofen,Warfarin,CRITICAL,Increased bleeding risk,Medical_Literature
+Warfarin,Acetaminophen,HIGH,Enhanced anticoagulation,Medical_Literature
+Acetaminophen,Warfarin,HIGH,Enhanced anticoagulation,Medical_Literature
+Heparin,Aspirin,CRITICAL,Severe bleeding risk,Medical_Literature
+Aspirin,Heparin,CRITICAL,Severe bleeding risk,Medical_Literature
+Morphine,Lorazepam,CRITICAL,Respiratory depression,Medical_Literature
+Lorazepam,Morphine,CRITICAL,Respiratory depression,Medical_Literature
+Oxycodone,Alprazolam,CRITICAL,CNS depression,Medical_Literature
+Alprazolam,Oxycodone,CRITICAL,CNS depression,Medical_Literature
+Fentanyl,Midazolam,CRITICAL,Respiratory arrest risk,Medical_Literature
+Midazolam,Fentanyl,CRITICAL,Respiratory arrest risk,Medical_Literature
+Codeine,Diazepam,HIGH,Additive sedation,Medical_Literature
+Diazepam,Codeine,HIGH,Additive sedation,Medical_Literature
+Digoxin,Furosemide,HIGH,Electrolyte imbalance,Medical_Literature
+Furosemide,Digoxin,HIGH,Electrolyte imbalance,Medical_Literature
+Digoxin,Quinidine,CRITICAL,Digoxin toxicity,Medical_Literature
+Quinidine,Digoxin,CRITICAL,Digoxin toxicity,Medical_Literature
+Metoprolol,Verapamil,HIGH,Severe bradycardia,Medical_Literature
+Verapamil,Metoprolol,HIGH,Severe bradycardia,Medical_Literature
+Amiodarone,Warfarin,HIGH,Enhanced anticoagulation,Medical_Literature
+Warfarin,Amiodarone,HIGH,Enhanced anticoagulation,Medical_Literature
+Simvastatin,Clarithromycin,HIGH,Rhabdomyolysis risk,Medical_Literature
+Clarithromycin,Simvastatin,HIGH,Rhabdomyolysis risk,Medical_Literature
+Atorvastatin,Gemfibrozil,HIGH,Muscle toxicity,Medical_Literature
+Gemfibrozil,Atorvastatin,HIGH,Muscle toxicity,Medical_Literature
+Lovastatin,Cyclosporine,CRITICAL,Severe myopathy,Medical_Literature
+Cyclosporine,Lovastatin,CRITICAL,Severe myopathy,Medical_Literature
+Phenelzine,Sertraline,CRITICAL,Serotonin syndrome,Medical_Literature
+Sertraline,Phenelzine,CRITICAL,Serotonin syndrome,Medical_Literature
+Tranylcypromine,Fluoxetine,CRITICAL,Hypertensive crisis,Medical_Literature
+Fluoxetine,Tranylcypromine,CRITICAL,Hypertensive crisis,Medical_Literature
+Lithium,Furosemide,HIGH,Lithium toxicity,Medical_Literature
+Furosemide,Lithium,HIGH,Lithium toxicity,Medical_Literature
+Lithium,ACE_Inhibitors,HIGH,Increased lithium levels,Medical_Literature
+ACE_Inhibitors,Lithium,HIGH,Increased lithium levels,Medical_Literature
+Ciprofloxacin,Theophylline,HIGH,Theophylline toxicity,Medical_Literature
+Theophylline,Ciprofloxacin,HIGH,Theophylline toxicity,Medical_Literature
+Erythromycin,Digoxin,HIGH,Digoxin toxicity,Medical_Literature
+Digoxin,Erythromycin,HIGH,Digoxin toxicity,Medical_Literature
+Rifampin,Warfarin,HIGH,Decreased anticoagulation,Medical_Literature
+Warfarin,Rifampin,HIGH,Decreased anticoagulation,Medical_Literature
+Cyclosporine,Ketoconazole,HIGH,Immunosuppressant toxicity,Medical_Literature
+Ketoconazole,Cyclosporine,HIGH,Immunosuppressant toxicity,Medical_Literature
+Tacrolimus,Fluconazole,HIGH,Increased immunosuppression,Medical_Literature
+Fluconazole,Tacrolimus,HIGH,Increased immunosuppression,Medical_Literature
+Insulin,Beta_blockers,HIGH,Masked hypoglycemia,Medical_Literature
+Beta_blockers,Insulin,HIGH,Masked hypoglycemia,Medical_Literature
+Methotrexate,Trimethoprim,HIGH,Bone marrow suppression,Medical_Literature
+Trimethoprim,Methotrexate,HIGH,Bone marrow suppression,Medical_Literature
+Phenytoin,Fluconazole,HIGH,Phenytoin toxicity,Medical_Literature
+Fluconazole,Phenytoin,HIGH,Phenytoin toxicity,Medical_Literature

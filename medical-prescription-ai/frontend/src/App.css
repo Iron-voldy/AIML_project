@@ -1,0 +1,12 @@
+/* App.css */
+.App {
+  text-align: center;
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+/* Tailwind CSS is used for most styling, this is just for any custom styles */
