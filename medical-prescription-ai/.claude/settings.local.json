@@ -14,7 +14,8 @@
       "Bash(npm install:*)",
       "WebFetch(domain:huggingface.co)",
       "WebFetch(domain:www.kaggle.com)",
-      "WebFetch(domain:github.com)"
+      "WebFetch(domain:github.com)",
+      "Bash(test:*)"
     ],
     "deny": [],
     "ask": []
